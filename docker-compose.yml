@@ -1,0 +1,9 @@
+services:
+  strazh:
+    build: .
+    ports: ["3004:3004"]
+    env_file: .env
+    volumes: ["strazh-data:/data"]
+    restart: unless-stopped
+volumes:
+  strazh-data:
